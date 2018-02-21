@@ -68,3 +68,15 @@ Finally, in case you want to delete the current build of the manipulation dreamb
 ```
 delete_dreambed_image
 ```
+
+### Parameters
+The parameters used for the creation of the dreambed Docker image when using the helper scripts are declared in the file `Bash/common_vars.sh`.
+
+For best performance, we recommend that you only edit the parameters that appear in the following list:
+
+* `IMAGE_NAME`: this is the name of the docker image that will be built. Default: 'dreambed_img'.
+* `CONTAINER_NAME`: name of the container to be created. Default: 'robdream_container'
+* `USE_NVIDIA_DOCKER`: enable use of [nvidia-docker](https://github.com/NVIDIA/nvidia-docker). Default: 'false'
+* `CONTAINER_USER`: the username that you'll when running the containers. Default: 'robdream'
+* `CONTAINER_FOLDER`: a shared folder inside the container. Default: '/home/$CONTAINER_USER/shared_folder'
+* `LOCAL_FOLDER`: a directory in which the container shared folder will be mirrored. Default: '/home/$USER/robdream_docker/'
