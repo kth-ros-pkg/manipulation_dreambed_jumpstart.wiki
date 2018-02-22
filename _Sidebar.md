@@ -5,14 +5,14 @@
 [[Docker]]
 
 # Manipulation dreambed
-[[Information]]
+<!-- [[Information]] -->
 
 [[Integration of new methods]]
 
-[[Launchfiles]]
+<!-- [[Launchfiles]] -->
 
 # Hierarchical Fingertip Space Planning
-[[Getting started]]
+<!-- [[Getting started]] -->
 
 [[HFTS Grasp Planner]]
 
