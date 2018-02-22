@@ -8,7 +8,7 @@ To facilitate running the dreambed container(s), we have prepared a set of helpe
 * Build a Docker image from the Dockerfile.
 * Create a container from the built image.
 * Start the container.
-* Run a container as a regular user or as root.
+* Execute a container as a regular user or as root.
 * Delete the container.
 * Delete the built image
 * Pre-specify parameters such as image name, container name, location of shared folders (mounted as Volumes), and choose if you want to use the nvidia-optimized or the regular docker app.
@@ -45,11 +45,16 @@ start_dreambed_container
 
 Next, execute (i.e. log into) the started container:
 ```
-run_dreambed_container
+exec_dreambed_container
 ```
 
-**Note**: you can run `run_dreambed_container` from multiple terminals. This may prove useful if, for example, you want to run roscore in one terminal, the dreambed packages in another, and system-performance tools like `htop` or `ps`.
+**Note**: you can run `exec_dreambed_container` from multiple terminals. This may prove useful if, for example, you want to run roscore in one terminal, the dreambed packages in another, and system-performance tools like `htop` or `ps`.
 
+You can also log into the container as root:
+
+```
+rootexec_dreambed_container
+```
 
 Whenever you want to stop the running containers, just type:
 ```
