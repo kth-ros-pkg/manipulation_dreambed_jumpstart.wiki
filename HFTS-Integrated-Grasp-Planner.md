@@ -50,7 +50,7 @@ If planning a grasp was succesful, you should receive a message containing a ```
 
 ## Configuring hfts_integrated_planner_node
 
-The parameters read by the hfts_integrated_planner_node from the parameter server are the following:
+All parameters that are required on startup or not likely to change while a node is running are set on the ROS parameter server. Those are the following:
 
 ```
 visualize_grasps: False
@@ -87,4 +87,12 @@ The parameter ```environment_file_name``` must be a path relative to the package
 The parameter ```manipulator_name``` specifies which manipulator of the robot to use for planning.
 
 Finally, the parameters ```joint_state_topic``` and ```joint_names_mapping``` serve for synchronization of the robot state. The parameter joint_state_topic must be the name of a ROS topic on which the current joint states of the robot are published. It is assumed that the published joint state contains the joint states for the whole robot, i.e. the arm and the hand. The parameter ```joint_names_mapping``` is optional and may define a mapping from joint names used in the joint states messages published on joint_state_topic to the joint names used in the OpenRAVE model. If no joint states are published, a planning request always needs to specify the start configuration.
+
+## Dynamic parameters
+Parameters that directly affect the performance of the algorithms that a user may want to change without restarting the node can be set using dynamic reconfigure.
+See `hfts_grasp_planner/cfg/integrated_hfts_planner.cfg` for details.
+
+
+
+The planning scene can be modified using the services `/hfts_integrated_grasp_planner_node/add_object` and `/hfts_integrated_grasp_planner_node/remove_object`. Again, please consult the service definitions in `hfts_grasp_planner/srv/AddObject.srv` and `hfts_grasp_planner/srv/RemoveObject.srv` for more details.
 
