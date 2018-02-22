@@ -18,7 +18,7 @@ To facilitate running the dreambed container(s), we have prepared a set of helpe
 Before you start using the scripts, run the file `set_docker_aliases.sh` located in this repository root. It will echo a set of shortcuts for our helper scripts into your .bashrc file.
 
 ```
-sudo ./set_docker_aliases.sh
+./set_docker_aliases.sh
 ```
 
 ### Docker image & container creation
