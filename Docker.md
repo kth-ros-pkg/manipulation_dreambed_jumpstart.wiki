@@ -8,7 +8,7 @@ To facilitate running the dreambed container(s), we have prepared a set of helpe
 * Build a Docker image from the Dockerfile.
 * Create a container from the built image.
 * Start the container.
-* Execute the container as a regular user or as root.
+* Run a container as a regular user or as root.
 * Delete the container.
 * Delete the built image
 * Pre-specify parameters such as image name, container name, location of shared folders (mounted as Volumes), and choose if you want to use the nvidia-optimized or the regular docker app.
@@ -36,7 +36,7 @@ create_dreambed_container
 
 If everything went well, the container will be started and you'll be automatically logged-in. If you want to close the current session, type `exit`
 
-### How to start, execute and stop the container
+### How to start, run and stop the container
 Docker containers need to be started everytime you're going to use them. Run the following command to start the dreambed container:
 
 ```
@@ -45,10 +45,10 @@ start_dreambed_container
 
 Next, execute (i.e. log into) the started container:
 ```
-exec_dreambed_container
+run_dreambed_container
 ```
 
-**Note**: you can run `exec_dreambed_container` from multiple terminals. This may prove useful if, for example, you want to run roscore in one terminal, the dreambed packages in another, and system-performance tools like `htop` or `ps`.
+**Note**: you can run `run_dreambed_container` from multiple terminals. This may prove useful if, for example, you want to run roscore in one terminal, the dreambed packages in another, and system-performance tools like `htop` or `ps`.
 
 
 Whenever you want to stop the running containers, just type:
@@ -60,7 +60,7 @@ stop_dreambed_container
 If you want to delete the existing container, type:
 
 ```
-delete_dreambed_contrainer
+delete_dreambed_container
 ```
 
 Finally, in case you want to delete the current build of the manipulation dreambed Dockerfile, run:
